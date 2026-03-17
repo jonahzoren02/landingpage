@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M&S Repuestos y Servicios | Calidad en cada pieza</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        /* Colores personalizados basados en el logo */
+        :root {
+            --ms-blue: #1e3a8a;
+            /* Azul corporativo */
+            --ms-red: #dc2626;
+            /* Rojo acento */
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 font-sans text-gray-900">
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="bg-blue-900 text-white p-2 rounded-lg font-bold text-xl">M&S</div>
+                <span class="hidden md:block font-bold text-blue-900 uppercase tracking-tighter">Repuestos y
+                    Servicios</span>
+            </div>
+
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#" class="hover:text-red-600 transition">Inicio</a>
+                <a href="#" class="hover:text-red-600 transition">Catálogo</a>
+                <a href="#" class="hover:text-red-600 transition">Servicios</a>
+                <a href="#" class="hover:text-red-600 transition">Contacto</a>
+            </div>
+
+            <div class="flex items-center space-x-4">
+                <button class="text-gray-600 hover:text-blue-900"><i
+                        class="fa-solid fa-magnifying-glass text-xl"></i></button>
+                <button
+                    class="bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-700 transition font-semibold">Cotizar</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative bg-blue-900 py-20 px-4 overflow-hidden">
+        <div class="absolute inset-0 opacity-20">
+            <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&q=80&w=2000"
+                alt="Background" class="w-full h-full object-cover">
+        </div>
+        <div class="container mx-auto relative z-10 text-center text-white">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6">Encuentra el repuesto exacto para tu vehículo</h1>
+            <p class="text-lg md:text-xl mb-8 text-blue-100 max-w-2xl mx-auto">Calidad garantizada, asesoría técnica y
+                envíos a todo el país. Tu motor en las mejores manos.</p>
+
+            <div class="bg-white p-2 rounded-xl shadow-2xl max-w-3xl mx-auto flex flex-col md:flex-row gap-2">
+                <input type="text" placeholder="¿Qué pieza buscas? (ej. Filtro, Bujía...)"
+                    class="flex-grow p-4 text-gray-800 focus:outline-none rounded-lg">
+                <select class="p-4 text-gray-600 border-l border-gray-200 focus:outline-none bg-gray-50">
+                    <option>Marca de Auto</option>
+                    <option>Toyota</option>
+                    <option>Hyundai</option>
+                    <option>Kia</option>
+                </select>
+                <button
+                    class="bg-red-600 hover:bg-red-700 text-white px-8 py-4 rounded-lg font-bold transition">Buscar</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-16 container mx-auto px-4">
+        <h2 class="text-3xl font-bold mb-10 text-center text-blue-900">Nuestras Categorías</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div
+                class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 text-center hover:shadow-md transition cursor-pointer group">
+                <div
+                    class="bg-gray-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-red-100 transition">
+                    <i class="fa-solid fa-engine text-red-600 text-2xl"></i>
+                </div>
+                <h3 class="font-bold">Motor</h3>
+            </div>
+            <div
+                class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 text-center hover:shadow-md transition cursor-pointer group">
+                <div
+                    class="bg-gray-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-red-100 transition">
+                    <i class="fa-solid fa-car-battery text-red-600 text-2xl"></i>
+                </div>
+                <h3 class="font-bold">Electricidad</h3>
+            </div>
+            <div
+                class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 text-center hover:shadow-md transition cursor-pointer group">
+                <div
+                    class="bg-gray-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-red-100 transition">
+                    <i class="fa-solid fa-gears text-red-600 text-2xl"></i>
+                </div>
+                <h3 class="font-bold">Suspensión</h3>
+            </div>
+            <div
+                class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 text-center hover:shadow-md transition cursor-pointer group">
+                <div
+                    class="bg-gray-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-red-100 transition">
+                    <i class="fa-solid fa-oil-can text-red-600 text-2xl"></i>
+                </div>
+                <h3 class="font-bold">Lubricantes</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-gray-100 py-16">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-end mb-10">
+                <div>
+                    <h2 class="text-3xl font-bold text-blue-900">Productos Destacados</h2>
+                    <p class="text-gray-600">Lo más buscado esta semana</p>
+                </div>
+                <a href="#" class="text-red-600 font-bold hover:underline">Ver todo el catálogo →</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition">
+                    <div class="h-48 bg-gray-200 flex items-center justify-center">
+                        <img src="https://images.unsplash.com/photo-1620055375842-12628ec26f6d?auto=format&fit=crop&q=80&w=400"
+                            alt="Producto" class="object-cover w-full h-full">
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-red-600 uppercase">Frenos</span>
+                        <h3 class="text-lg font-bold mt-1">Pastillas de Freno Premium</h3>
+                        <p class="text-gray-500 text-sm mt-2">Compatible con Toyota Hilux / Fortuner</p>
+                        <div class="mt-4 flex justify-between items-center">
+                            <span class="text-xl font-bold text-blue-900">S/ 120.00</span>
+                            <button class="bg-blue-900 text-white p-2 rounded-lg hover:bg-blue-800"><i
+                                    class="fa-solid fa-cart-shopping"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-blue-950 text-white py-12">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div>
+                <h4 class="text-2xl font-bold mb-4">M&S</h4>
+                <p class="text-blue-200">Importadores directos de las mejores marcas del mercado automotriz.</p>
+                <div class="mt-6 flex space-x-4">
+                    <a href="#" class="text-2xl hover:text-red-500"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="text-2xl hover:text-red-500"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#" class="text-2xl hover:text-red-500"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4 uppercase">Enlaces</h4>
+                <ul class="space-y-2 text-blue-200">
+                    <li><a href="#" class="hover:text-white">Preguntas Frecuentes</a></li>
+                    <li><a href="#" class="hover:text-white">Políticas de Envío</a></li>
+                    <li><a href="#" class="hover:text-white">Términos y Condiciones</a></li>
+                    <li><a href="#" class="hover:text-white">Libro de Reclamaciones</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4 uppercase">Ubicación</h4>
+                <p class="text-blue-200 flex items-start">
+                    <i class="fa-solid fa-location-dot mt-1 mr-3"></i>
+                    Av. Principal Automotriz 123, <br>Lima, Perú.
+                </p>
+                <p class="mt-4 text-blue-200 flex items-center">
+                    <i class="fa-solid fa-phone mr-3"></i>
+                    +51 987 654 321
+                </p>
+            </div>
+        </div>
+        <div class="border-t border-blue-900 mt-12 pt-8 text-center text-blue-400 text-sm">
+            &copy; 2026 M&S Repuestos y Servicios. Todos los derechos reservados.
+        </div>
+    </footer>
+
+
+
+    <div class="z-40 mt-5">
+        <p class="text-xs text-gray-400">SKU: 12345678</p>
+        <p>Repuesto de luces delanteras</p>
+        <div class="flex justify-between">
+            <p>Precio: 100.00 €</p>
+            <p>Cantidad: 1</p>
+        </div>
+    </div>
+
+</body>
+
+</html>
