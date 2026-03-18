@@ -13,6 +13,7 @@
       href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="/app.css" />
   </head>
 
   <body class="font-sans max-w-screen-sm overflow-x-hidden">
@@ -176,7 +177,7 @@
             data-carousel="slide"
           >
             <!-- Carousel wrapper -->
-            <div class="relative h-72 overflow-hidden rounded-base mt-3">
+            <div class="relative h-80 overflow-hidden rounded-base mt-3">
               <!-- Item 1 -->
               <div class="hidden duration-700 ease-in-out" data-carousel-item>
                 <div class="absolute block w-full bg-white">
@@ -417,9 +418,9 @@
         <div
           class="bg-[url('/assets/oferta_fondo.png')] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center py-5"
         >
-          <h2 class="font-bold text-2xl">FORD RANGER 2024</h2>
+          <h2 class="font-bold text-2xl animation-scaler">FARO DELANTERO</h2>
           <h3
-            class="bg-red-500 w-full text-center my-1 text-sm text-white font-semibold"
+            class="bg-red-500 w-full text-center my-1 text-sm text-white font-semibold animation-scaler"
           >
             FORD RANGER 2024
           </h3>
@@ -432,8 +433,11 @@
             />
           </div>
 
-          <button class="bg-red-500 px-9 py-1 rounded-md text-white text-xl">
-            Contactar
+          <button
+            class="flex items-baseline justify-center gap-3 bg-red-500 px-9 py-1 rounded-md text-white text-xl animation-scaler"
+          >
+            <i class="fa-solid fa-cart-plus text-base dark:text-white"></i>
+            <span class="text-base">Agregar</span>
           </button>
         </div>
       </div>
@@ -650,6 +654,43 @@
         </div>
       </div>
 
+      <!-- Kit con descuento -->
+      <div class="mt-13">
+        <div
+          class="border-t-[1px] border-t-gray-300 border-b-[1px] border-b-gray-300"
+        >
+          <div class="flex justify-between items-center px-3 py-2">
+            <h2 class="text-[20x] font-bold">Kit con descuento</h2>
+          </div>
+        </div>
+
+        <div
+          class="bg-[url('/assets/oferta_fondo.png')] bg-cover bg-center bg-no-repeat flex flex-col items-center justify-center py-5"
+        >
+          <h2 class="font-bold text-2xl animation-scaler">KIT CON DESCUENTO</h2>
+          <h3
+            class="bg-red-500 w-full text-center my-1 text-sm text-white font-semibold animation-scaler"
+          >
+            TOYOTA PRIUS
+          </h3>
+          <p class="text-xs font-semibold">SKU: 12345678</p>
+          <div class="flex items-center justify-center size-3/5 my-5">
+            <img
+              src="/assets/kit_descuento.avif"
+              class="animate-ping:scale-150 w-full object-contain"
+              alt="..."
+            />
+          </div>
+
+          <button
+            class="flex items-baseline justify-center gap-3 bg-red-500 px-9 py-1 rounded-md text-white text-xl animation-scaler"
+          >
+            <i class="fa-solid fa-cart-plus text-base dark:text-white"></i>
+            <span class="text-base">Agregar</span>
+          </button>
+        </div>
+      </div>
+
       <!-- Products with the best rating -->
       <div class="mt-10">
         <div
@@ -862,6 +903,53 @@
         </div>
       </div>
     </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-500 pt-3 pb-5">
+      <!--Slogan-->
+      <div>
+        <h2
+          class="text-2xl font-extrabold text-center text-red-400 tracking-tighter"
+        >
+          LA CASA DEL AUTOMOVIL
+        </h2>
+        <div class="text-white text-center">
+          <p class="-mt-2">"El repuesto exacto en el lugar preciso"</p>
+          <p class="mt-3 text-gray-300">
+            Nos dedicamos a ofrecer los mejores repuestos de automóviles de
+            cualquier marca, modelo y año, en Ayacucho, Perú.
+          </p>
+        </div>
+      </div>
+
+      <!--Contact information-->
+      <div class="flex flex-col gap-2 px-4 mt-4 text-center">
+        <div class="bg-gray-400/40 py-2">
+          <p class="text-gray-700 text-sm">DIRECCIÓN</p>
+          <p class="text-white px-6">
+            Av. Libertador General Bernardo O'Higgins, 1000, Perú
+          </p>
+        </div>
+        <div class="bg-gray-400/40 py-2">
+          <p class="text-gray-700 text-sm">HORARIO</p>
+          <p class="text-white px-6">
+            Lun. a Dom. de 7:00 a 18:00
+          </p>
+        </div>
+        <div class="bg-gray-400/40 py-2">
+          <p class="text-gray-700 text-sm">WHATSAPP</p>
+          <p class="text-white px-6">
+            +51 987654321
+          </p>
+        </div>
+        <div class="bg-gray-400/40 py-2">
+          <p class="text-gray-700 text-sm">CORREO</p>
+          <p class="text-white px-6">
+            info@weblca.com
+          </p>
+        </div>
+      </div>
+    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
     <script src="/app.js"></script>
